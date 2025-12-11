@@ -1,0 +1,3 @@
+D:/Uni/Computergrafik/Aufgabe_2/CMakeFiles/raytracer.dir
+D:/Uni/Computergrafik/Aufgabe_2/CMakeFiles/edit_cache.dir
+D:/Uni/Computergrafik/Aufgabe_2/CMakeFiles/rebuild_cache.dir
